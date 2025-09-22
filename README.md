@@ -1,0 +1,1 @@
+# synth-intel-registry
